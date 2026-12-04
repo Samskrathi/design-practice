@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/bookmyshow.iml" filepath="$PROJECT_DIR$/bookmyshow.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bookmyshow.main.iml" filepath="$PROJECT_DIR$/.idea/modules/bookmyshow.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bookmyshow.test.iml" filepath="$PROJECT_DIR$/.idea/modules/bookmyshow.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/design-practice.iml" filepath="$PROJECT_DIR$/.idea/design-practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/parkinglot.iml" filepath="$PROJECT_DIR$/.idea/modules/parkinglot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/parkinglot.main.iml" filepath="$PROJECT_DIR$/.idea/modules/parkinglot.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/parkinglot.test.iml" filepath="$PROJECT_DIR$/.idea/modules/parkinglot.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/splitwise.iml" filepath="$PROJECT_DIR$/splitwise.iml" />
+    </modules>
+  </component>
+</project>
